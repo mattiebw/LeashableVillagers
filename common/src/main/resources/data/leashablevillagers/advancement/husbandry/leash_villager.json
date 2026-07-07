@@ -25,7 +25,7 @@
             "condition": "minecraft:entity_properties",
             "entity": "this",
             "predicate": {
-              "type": "minecraft:villager"
+              "entity_type": "minecraft:villager"
             }
           }
         ]
