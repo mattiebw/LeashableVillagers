@@ -16,14 +16,14 @@ logoFile = "assets/leashablevillagers/icon.png"
 [[dependencies.leashablevillagers]]
 modId = "neoforge"
 type = "required"
-versionRange = "[21,)"
+versionRange = "[26.1,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.leashablevillagers]]
 modId = "minecraft"
 type = "required"
-versionRange = "[1.21.1,)"
+versionRange = "[26.1,)"
 ordering = "NONE"
 side = "BOTH"
 
