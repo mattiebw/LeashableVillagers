@@ -18,10 +18,10 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "dev.mattware.leashablevillagers.fabric.LeashablevillagersFabric"
+      "dev.mattware.leashablevillagers.fabric.LeashableVillagersFabric"
     ],
     "client": [
-      "dev.mattware.leashablevillagers.fabric.client.LeashablevillagersFabricClient"
+      "dev.mattware.leashablevillagers.fabric.client.LeashableVillagersFabricClient"
     ]
   },
   "mixins": [
