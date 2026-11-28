@@ -20,18 +20,16 @@
             "minecraft:lead"
           ]
         },
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "entity_type": "minecraft:villager",
-              "flags": {
-                "is_baby": true
-              }
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:villager",
+            "minecraft:flags": {
+              "is_baby": true
             }
           }
-        ]
+        }
       }
     }
   }
